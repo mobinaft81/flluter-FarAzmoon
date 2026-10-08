@@ -86,7 +86,7 @@ Make sure you have Flutter and Dart installed on your development environment.
 Clone the repository:
 
 ```bash
-git clone https://github.com/MobinaFetrati/FarAzmoon-flutter.git
+git clone https://github.com/CodeminTech/FarAzmoon-flutter.git
 ```
 
 Navigate to the project directory:
@@ -115,8 +115,9 @@ The project demonstrates practical experience in Flutter application development
 
 ## 👩‍💻 Developer
 
-**Mobina Fetrati**
+**CodemonTech**
 
-Flutter Developer focused on building cross-platform mobile applications with Flutter and Dart.
+Flutter Developer | Mobile Application Developer
 
-GitHub: https://github.com/MobinaFetrati
+🔗 GitHub:
+GitHub: https://github.com/CodeminTech
